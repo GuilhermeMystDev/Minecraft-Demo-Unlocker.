@@ -1,4 +1,4 @@
-# Minecraft Demo Unlocker
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/22d90c23-6a58-4817-8597-1ba295284d98" /># Minecraft Demo Unlocker
 
 A research project exploring Minecraft Java Edition Demo behavior through NBT data analysis.
 
@@ -42,6 +42,17 @@ Use experimental world files at your own risk. Always back up your original worl
 This repository is licensed under the MIT License.
 
 See [LICENSE](LICENSE) for details.
+
+
+
+Important
+## Safe & Clean Research
+
+* **No Cracks or Piracy:** This project strictly studies how Minecraft reads its own world save files (`level.dat`).
+* **100% Vanilla Files:** No game binaries, launchers, or `.jar` / `.dll` files are modified or redistributed.
+
+
+
 
 ---
 
